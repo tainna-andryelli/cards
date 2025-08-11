@@ -15,7 +15,7 @@ A simple Go project for creating, shuffling, saving, and loading a deck of playi
 ### Clone the repository
 
 ```sh
-git clone <repository-url>
+git clone https://github.com/tainna-andryelli/cards.git
 ```
 
 ### Run the program
